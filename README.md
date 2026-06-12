@@ -1,3 +1,45 @@
+# usePopcorn
+
+## Overview
+
+usePopcorn is a React application that allows users to search for movies, view detailed information, rate movies, and manage a personalized watched movies list.
+
+The application integrates with the OMDb (Open Movie Database) API to fetch movie data, including ratings, genres, cast members, directors, release dates, and more. Users can track the movies they have watched, assign personal ratings, and view statistics about their movie-watching habits.
+
+## Features
+
+* Search for movies using the OMDb API
+* View detailed movie information
+* Rate movies and add them to a watched list
+* Remove movies from the watched list
+* Display statistics about watched movies
+* Automatically focus the search input and use the **Enter** key to start a search
+* Use the **Escape** key to close the movie details modal
+* Persist watched movies in the browser using localStorage
+* Responsive and user-friendly interface
+
+## Technologies Used
+
+* React
+* JavaScript (ES6+)
+* CSS
+* OMDb API
+* Local Storage
+
+## Learning Outcomes
+
+Through this project, I practiced:
+
+* React Hooks (`useState`, `useEffect`)
+* Custom Hooks
+* API integration and data fetching
+* Conditional rendering
+* State management
+* Event handling and keyboard shortcuts
+* Local storage persistence
+* Component-based architecture
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -15,7 +57,6 @@ The page will reload when you make changes.\
 You may also see any lint errors in the console.
 
 ### `npm test`
-
 Launches the test runner in the interactive watch mode.\
 See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
@@ -27,7 +68,6 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
 ### `npm run eject`
 
@@ -68,3 +108,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+

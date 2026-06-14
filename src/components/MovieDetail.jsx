@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import StarRating from "./StarRating";
 import Loading from "./Loading";
+import useKey from "./Hooks/useKey";
 
 function MovieDetail({
   selectedId,
@@ -64,19 +65,7 @@ function MovieDetail({
     };
   }, [title]);
 
-  useEffect(() => {
-    function handleKeyDown(event) {
-      if (event.code === "Escape") {
-        handleCloseMovie();
-        console.log("Escape key pressed, closing movie details.");
-      }
-    }
-    document.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      document.removeEventListener("keydown", handleKeyDown);
-    };
-  }, [handleCloseMovie]);
+  useKey("Escape", handleCloseMovie);
 
   return (
     <>
